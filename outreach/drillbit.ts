@@ -4,6 +4,12 @@ const letter: OutreachLetter = {
   to: "the Drillbit team",
   subject: "Could I please please (please) come work with you at Drillbit?",
   greeting: "hey, I'm Zain.",
+  video: "/video/drillbit.mp4",
+  cutout: true,
+  poster: "/video/drillbit.jpg",
+  crop: [0.0944, 0.0, 0.8667, 1.0],
+  // the second each line starts in the recording, taken from its transcript
+  cues: [0, 1.8, 19.1, 26.2, 51.2, 77.8, 88.7, 98.2, 98.5],
   paragraphs: [
     "so I was looking into Drillbit, and from what I can tell, you guys basically built Mason, who runs the office for home service contractors. so the leads, the scheduling, the quotes, the payments. which I thought was really interesting, because I spent about three years as the only engineer at a contractor, building their version of that. so I figured I'd reach out.",
     "anyways, if you're seeing this, that means that you've seen my email. and like I said there, I'm a computer engineering student at [Waterloo](https://uwaterloo.ca/), and I'm looking for an internship from january to april.",

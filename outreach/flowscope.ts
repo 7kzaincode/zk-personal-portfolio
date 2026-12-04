@@ -4,6 +4,12 @@ const letter: OutreachLetter = {
   to: "the Flowscope team",
   subject: "Could I please please (please) come work with you at Flowscope?",
   greeting: "hey, I'm Zain.",
+  video: "/video/flowscope.mp4",
+  cutout: true,
+  poster: "/video/flowscope.jpg",
+  crop: [0.0857, 0.0, 0.8667, 1.0],
+  // the second each line starts in the recording, taken from its transcript
+  cues: [0, 1.9, 16.2, 23.8, 56.5, 82.9, 93.5, 103.7, 104.0],
   paragraphs: [
     "so I was looking into Flowscope, and from what I can tell, you guys basically go into a company, map out how the work actually gets done, and then rebuild it around AI. which I thought was really interesting, because I spent about three years doing pretty much that for one company, an appliance contractor. so I figured I'd reach out.",
     "anyways, if you're seeing this, that means that you've seen my email. and like I said there, I'm a computer engineering student at [Waterloo](https://uwaterloo.ca/), and I'm looking for an internship from january to april.",

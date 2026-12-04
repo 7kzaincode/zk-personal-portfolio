@@ -4,6 +4,12 @@ const letter: OutreachLetter = {
   to: "the Evos team",
   subject: "Could I please please (please) come work with you at Evos?",
   greeting: "hey, I'm Zain.",
+  video: "/video/evos.mp4",
+  cutout: true,
+  poster: "/video/evos.jpg",
+  crop: [0.0776, 0.0, 0.8667, 1.0],
+  // the second each line starts in the recording, taken from its transcript
+  cues: [0, 1.1, 24.6, 31.4, 66.9, 93.7, 104.0, 114.3, 114.6],
   paragraphs: [
     "so I was looking into Evos, and from what I can tell, you guys basically build operators that learn a job from a company's best people, and then actually do that work in the software the company already uses, so nobody has to rip anything out. and it's for the kind of businesses that make and move things, so logistics, manufacturing, that sort of thing. which I thought was really interesting, because that's pretty much how I ended up building software for an appliance contractor. I learned the job from the people doing it first. so I figured I'd reach out.",
     "anyways, if you're seeing this, that means that you've seen my email. and like I said there, I'm a computer engineering student at [Waterloo](https://uwaterloo.ca/), and I'm looking for an internship from january to april.",

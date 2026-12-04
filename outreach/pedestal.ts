@@ -4,6 +4,12 @@ const letter: OutreachLetter = {
   to: "the Pedestal team",
   subject: "Could I please please (please) come work with you at Pedestal?",
   greeting: "hey, I'm Zain.",
+  video: "/video/pedestal.mp4",
+  cutout: true,
+  poster: "/video/pedestal.jpg",
+  crop: [0.0871, 0.0, 0.8667, 1.0],
+  // the second each line starts in the recording, taken from its transcript
+  cues: [0, 1.1, 18.9, 25.8, 57.6, 83.5, 94.4, 104.0, 104.3],
   paragraphs: [
     "so I was looking into Pedestal, and from what I can tell, you guys basically build agents for supply chain and logistics teams. and the part that stood out to me is that when an agent doesn't know how something's done, it actually goes and asks the company's own experts. which I thought was really interesting, because I spent about three years building a system with agents in it for an appliance contractor. so I figured I'd reach out.",
     "anyways, if you're seeing this, that means that you've seen my email. and like I said there, I'm a computer engineering student at [Waterloo](https://uwaterloo.ca/), and I'm looking for an internship from january to april.",
