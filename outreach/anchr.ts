@@ -4,6 +4,12 @@ const letter: OutreachLetter = {
   to: "the Anchr team",
   subject: "Could I please please (please) come work with you at Anchr?",
   greeting: "hey, I'm Zain.",
+  video: "/video/anchr.mp4",
+  cutout: true,
+  poster: "/video/anchr.jpg",
+  crop: [0.0785, 0.0, 0.8667, 1.0],
+  // the second each line starts in the recording, taken from its transcript
+  cues: [0, 1.1, 16.8, 24.1, 54.5, 80.5, 91.1, 102.1, 102.4],
   paragraphs: [
     "so I was looking into Anchr, and from what I can tell, you guys basically sit on top of a food distributor's ERP and actually run the work. so the orders coming in, the purchasing, the invoicing. which I thought was really interesting, because I spent about three years building the procurement system for an appliance contractor. so I figured I'd reach out.",
     "anyways, if you're seeing this, that means that you've seen my email. and like I said there, I'm a computer engineering student at [Waterloo](https://uwaterloo.ca/), and I'm looking for an internship from january to april.",

@@ -4,6 +4,12 @@ const letter: OutreachLetter = {
   to: "the PataBid team",
   subject: "Could I please please (please) come work with you at PataBid?",
   greeting: "hey, I'm Zain.",
+  video: "/video/patabid.mp4",
+  cutout: true,
+  poster: "/video/patabid.jpg",
+  crop: [0.0807, 0.0, 0.8667, 1.0],
+  // the second each line starts in the recording, taken from its transcript
+  cues: [0, 0.9, 17.0, 23.6, 52.6, 78.5, 89.9, 99.6, 99.9],
   paragraphs: [
     "so I was looking into PataBid, and from what I can tell, you guys basically take a contractor's drawings and turn them into a priced estimate, with the supplier pricing pulled in live. and you're based out of Calgary, which is nice to see as a fellow Canadian. and interestingly enough, I spent about three years building something pretty similar for an appliance contractor. so I figured I'd reach out.",
     "anyways, if you're seeing this, that means that you've seen my email. and like I said there, I'm a computer engineering student at [Waterloo](https://uwaterloo.ca/), and I'm looking for an internship from january to april.",

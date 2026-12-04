@@ -4,6 +4,12 @@ const letter: OutreachLetter = {
   to: "the Operon team",
   subject: "Could I please please (please) come work with you at Operon?",
   greeting: "hey, I'm Zain.",
+  video: "/video/operon.mp4",
+  cutout: true,
+  poster: "/video/operon.jpg",
+  crop: [0.0817, 0.0, 0.8667, 1.0],
+  // the second each line starts in the recording, taken from its transcript
+  cues: [0, 1.4, 27.2, 34.1, 64.2, 89.5, 100.7, 111.9, 112.2],
   paragraphs: [
     "so I was looking into Operon, and from what I can tell, you guys basically take a plant's engineering drawings, so all the pipes and pumps and valves, and actually read them. and then you connect each of those to everything else the plant knows about it, like the datasheets and the work orders. and the part that stood out to me is that every fact keeps a link back to where it came from, and a person still approves what goes out. which I thought was really interesting, because I spent about three years building a system around that same idea for an appliance contractor. so I figured I'd reach out.",
     "anyways, if you're seeing this, that means that you've seen my email. and like I said there, I'm a computer engineering student at [Waterloo](https://uwaterloo.ca/), and I'm looking for an internship from january to april.",
