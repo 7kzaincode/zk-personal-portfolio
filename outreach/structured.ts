@@ -4,6 +4,12 @@ const letter: OutreachLetter = {
   to: "the Structured team",
   subject: "Could I please please (please) come work with you at Structured?",
   greeting: "hey, I'm Zain.",
+  video: "/video/structured.mp4",
+  cutout: true,
+  poster: "/video/structured.jpg",
+  crop: [0.0816, 0.0, 0.8667, 1.0],
+  // the second each line starts in the recording, taken from its transcript
+  cues: [0, 1.5, 25.0, 32.1, 63.1, 88.8, 100.2, 110.9, 111.2],
   paragraphs: [
     "so I was looking into Structured, and from what I can tell, you guys basically go through an architect's or an engineer's drawings before they go out, and catch the mistakes that would've been found way later on the job site. and the part that stood out to me is that every issue it finds points back to the exact page it's on, and a person still gets to accept it or not. which I thought was really interesting, because I spent about three years building a system around that same idea for an appliance contractor. so I figured I'd reach out.",
     "anyways, if you're seeing this, that means that you've seen my email. and like I said there, I'm a computer engineering student at [Waterloo](https://uwaterloo.ca/), and I'm looking for an internship from january to april.",

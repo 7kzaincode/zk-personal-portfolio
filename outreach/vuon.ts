@@ -4,6 +4,12 @@ const letter: OutreachLetter = {
   to: "the Vuon team",
   subject: "Could I please please (please) come work with you at Vuon?",
   greeting: "hey, I'm Zain.",
+  video: "/video/vuon.mp4",
+  cutout: true,
+  poster: "/video/vuon.jpg",
+  crop: [0.0876, 0.0, 0.8667, 1.0],
+  // the second each line starts in the recording, taken from its transcript
+  cues: [0, 1.2, 15.7, 22.4, 53.7, 79.5, 90.5, 101.1, 101.4],
   paragraphs: [
     "so I was looking into Vuon, and from what I can tell, you guys basically check every query a data agent writes before it runs, so the wrong numbers get caught before anyone ever sees them. which I thought was really interesting, because I spent about three years building a system around that same idea for an appliance contractor. so I figured I'd reach out.",
     "anyways, if you're seeing this, that means that you've seen my email. and like I said there, I'm a computer engineering student at [Waterloo](https://uwaterloo.ca/), and I'm looking for an internship from january to april.",

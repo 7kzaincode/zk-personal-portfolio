@@ -4,6 +4,12 @@ const letter: OutreachLetter = {
   to: "the Unsiloed team",
   subject: "Could I please please (please) come work with you at Unsiloed?",
   greeting: "hey, I'm Zain.",
+  video: "/video/unsiloed.mp4",
+  cutout: true,
+  poster: "/video/unsiloed.jpg",
+  crop: [0.0971, 0.0, 0.8667, 1.0],
+  // the second each line starts in the recording, taken from its transcript
+  cues: [0, 1.2, 19.2, 26.5, 57.1, 81.0, 91.5, 102.9, 103.2],
   paragraphs: [
     "so I was looking into Unsiloed, and from what I can tell, you guys basically take messy documents, so PDFs, scanned forms, contracts, and turn them into data that AI agents can actually use. and every value is tied back to where it sits in the original document. which I thought was really interesting, because I spent about three years building a system around that same idea for an appliance contractor. so I figured I'd reach out.",
     "anyways, if you're seeing this, that means that you've seen my email. and like I said there, I'm a computer engineering student at [Waterloo](https://uwaterloo.ca/), and I'm looking for an internship from january to april.",
